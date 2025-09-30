@@ -1,0 +1,6 @@
+[Unit]
+Description=Simple monitor for process test
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/monitor_test.sh
